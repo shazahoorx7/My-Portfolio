@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syed Zahoor Shah | Web Designer</title>
+<style>
+/* GLOBAL */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+body{
+background:#f5f7fa;
+color:#333;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+z-index:1000;
+}
+nav h2{
+color:#2563eb;
+}
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+nav a:hover{
+color:#2563eb;
+}
+
+/* HERO */
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 10%;
+flex-wrap:wrap;
+position:relative;
+background:white;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+overflow:hidden;
+transition:0.5s;
+}
+
+/* Background big text */
+.bg-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%, -50%);
+font-size:120px;
+font-weight:bold;
+color:rgba(37,99,235,0.05); /* subtle watermark */
+white-space:nowrap;
+pointer-events:none;
+z-index:0;
+}
+
+/* Hero content */
+.hero-text{
+max-width:500px;
+z-index:2;
+position:relative;
+transition:0.5s;
+}
+.hero-text h2{
+font-size:40px;
+margin-bottom:15px;
+color:#2563eb;
+}
+.hero-text span{
+color:#2563eb;
+}
+.hero-text p{
+margin-top:15px;
+line-height:1.6;
+color:#555;
+}
+
+/* Buttons */
+.buttons{
+margin-top:25px;
+}
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:6px;
+margin-right:10px;
+transition:0.3s;
+}
+.btn:hover{
+background:#1d4ed8;
+}
+
+/* Hero Image */
+.hero-image-container{
+position:relative;
+width:220px;
+transition:all 0.5s ease;
+}
+.hero img{
+width:100%;
+border-radius:10px;
+display:block;
+transition:all 0.5s ease;
+}
+
+/* Hover effect: image moves closer to text */
+.hero:hover .hero-image-container{
+transform:translateX(-60px);
+}
+
+/* SECTIONS */
+section{
+padding:70px 10%;
+}
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:28px;
+color:#2563eb;
+}
+
+/* SKILLS */
+.skills{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+.skill{
+background:white;
+padding:20px 30px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+font-weight:500;
+transition:0.3s;
+}
+.skill:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 20px rgba(0,0,0,0.12);
+}
+
+/* EXPERIENCE */
+.experience{
+text-align:center;
+max-width:700px;
+margin:auto;
+line-height:1.7;
+color:#555;
+transition:0.3s;
+}
+
+/* CONTACT */
+#contact p, #contact a{
+text-align:center;
+color:#333;
+margin-bottom:10px;
+}
+#contact a{
+color:#2563eb;
+text-decoration:none;
+font-weight:500;
+}
+#contact a:hover{
+text-decoration:underline;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:25px;
+background:#111;
+color:white;
+margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h2>Zahoor</h2>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<h1 class="bg-text">WEB DESIGNER</h1>
+
+<div class="hero-text">
+<h2>Hi, I'm <span>Syed Zahoor Shah</span></h2>
+<p>
+I am a web designer specializing in HTML, CSS, and JavaScript. Since 2024, I have
+been learning and practicing web design at Aptech, creating clean, responsive,
+and user-friendly websites.
+</p>
+
+<div class="buttons">
+<a href="https://shazahoorx7.github.io/petbot-website/index.html" class="btn">Check My Projects</a>
+</div>
+</div>
+
+<div class="hero-image-container">
+<img src="WhatsApp Image 2026-03-08 at 8.55.03 PM.jpeg" alt="Zahoor">
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2 class="section-title">Skills</h2>
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Responsive Design</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<h2 class="section-title">Experience</h2>
+<p class="experience">
+I started my web design journey in 2024 at Aptech where I gained practical
+knowledge of front-end development. I worked on multiple projects and learned
+how to build responsive layouts, structure web pages properly, and write clean
+HTML and CSS code.
+</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<p>Email: <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=new">syedshahofficialcdr@gmail.com</a></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Syed Zahoor Shah — Web Designer</p>
+</footer>
+
+</body>
+</html>
